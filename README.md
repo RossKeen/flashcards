@@ -39,5 +39,5 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - [ ] setup API Gateway to trigger the lambda
 - [ ] connect Next.js app to the API Gateway endpoint (press a button and do a thing with DDB)
 
-### stretch goals
+### stretch goals!
 - [] user auth with cognito
